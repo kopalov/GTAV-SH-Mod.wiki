@@ -16,6 +16,8 @@ Follow the instructions on that page to install Script HookV.
 **2d.** Open the extracted folder and delete `LUA_SDK.asi`.    
 **2e.** Copy `scripts` folder and `LUA.asi` to your GTA V directory.
 
+**3e.** A program that allows editing of `.lua` files. Notepad can be used for this but we recommend [Notepad++](https://notepad-plus-plus.org/) or [Atom.io](https://atom.io) with `lua-language` plugin.    
+
 ## Creating `The Savehouse Mod` folder
 This mod uses `persistence` system which means that it stores and retrieves data from your harddisk. Therefore it is essential not to skip this step as the mod will not work without it.   
 **1a.** Go to a location of your choice where you would like to create the new folder.   
@@ -53,5 +55,36 @@ local savepath = "YOUR-DRIVE:/YOUR/FOLDER/STRUCTURE/THE-FOLDER-NAME/"
 **1j.** When this is the first time of installing this mod then you are now finished. If you are upgrading from a previous version then please read the below section!
 
 ## Upgrading from previous version
+It is possible that because of our update your **Savehouse Mod Savefile** becomes corrupt. Do not worry your game save file won't! If you encounter bugs on first start after upgrading or just want to make sure you reduce the change of bugs then follow the below instructions.
 
-**1a.** 
+**1a.** Navigate to your `The Savehouse Mod` folder on your harddrive.     
+**1b.** Make a copy of the folder or the content to a location of your choice. This will be your `backup`.      
+**1c.** Now remove all the files in the folder. This will result in you losing your house/hotel/apartment! But don't worry by doing a little bit of coding you can revert this change. It is possible that items are changed into the mod which could mean that houses/hotels/apartments are missing we are sorry for that but won't be reverting it back. Then again by using the instructions below you might be able to add those items back in yourself.      
+
+### Editing your savefiles from `The Savehouse Mod`!
+Before you can start editing the new files they need to be created first. You can do that by starting the game. Then proceed with buying a house, renting a room, creating of custom save house depending on what changes you want to revert. After that close the game.
+
+**Custom** Open your original `custom` file and the new `custom` file with any of the programs previously mentioned. See if there are any major changes in the strings between them. With changes we mean this:
+````lua
+-- Original Custom file
+1,1,0,0,0,0,0,-1066.7385253906,-1152.8004150391,2.3458766937256,24.428289413452,1,0
+
+-- New Custom file
+1,1,0,0,0,0,0,-1066.7385253906,-1152.8004150391,2.3458766937256,24.428289413452,1,0,-1066.7385253906,-1152.8004150391,2.3458766937256,24.428289413452,1,0
+```
+And not:
+```lua
+-- Original Custom file
+1,1,0,0,0,0,0,-1066.7385253906,-1152.8004150391,2.3458766937256,24.428289413452,1,0
+2,1,0,0,0,0,0,-1066.7385253906,-1152.8004150391,2.3458766937256,24.428289413452,1,0
+3,1,0,0,0,0,0,-1066.7385253906,-1152.8004150391,2.3458766937256,24.428289413452,1,0
+4,1,0,0,0,0,0,-1066.7385253906,-1152.8004150391,2.3458766937256,24.428289413452,1,0
+5,1,0,0,0,0,0,-1066.7385253906,-1152.8004150391,2.3458766937256,24.428289413452,1,0
+6,1,0,0,0,0,0,-1066.7385253906,-1152.8004150391,2.3458766937256,24.428289413452,1,0
+
+-- New Custom file
+1,1,0,0,0,0,0,-1066.7385253906,-1152.8004150391,2.3458766937256,24.428289413452,1,0
+```
+
+# More details for savehouses / hotels will be coming soon...
+
