@@ -1,5 +1,3 @@
-# Installation of The Savehouse Mod
-
 In this chapter you will find detailed information about the installation of this mod. Carefully read and follow these instructions for a quick installation.
 
 ## Requirements
@@ -16,7 +14,7 @@ Follow the instructions on that page to install Script HookV.
     
 2c. Extract the .zip file to a location of your preference.   
 2d. Open the extracted folder and delete `LUA_SDK.asi`.    
-2e. Copy `scripts` folder and `LUA.asi` to your GTA V Directory.
+2e. Copy `scripts` folder and `LUA.asi` to your GTA V directory.
 
 ## Creating `The Savehouse Mod` folder
 This mod uses `persistence` system which means that it stores and retrieves data from your harddisk. Therefore it is essential not to skip this step as the mod will not work without it.   
@@ -26,4 +24,11 @@ This mod uses `persistence` system which means that it stores and retrieves data
 1d. Right click the newly created folder and click on `Properties`.    
 1e. Uncheck `Read-only` and click `Apply` followed by `Ok`.   
 
-![Uncheck Read Only](https://cloud.githubusercontent.com/assets/4426337/10829503/9f93d346-7e7a-11e5-9ee3-8aba3018dde4.png).
+![Uncheck Read Only](https://cloud.githubusercontent.com/assets/4426337/10829503/9f93d346-7e7a-11e5-9ee3-8aba3018dde4.png).    
+     
+## Installation
+1a. [Download the mod here](https://github.com/prexis74/GTAV-SH-Mod)     
+1b. Scroll down to the section `Download` and proceed with downloading the latest version.     
+1c. Save to a location on your harddrive and extract the folder.     
+1d. Copy the `scripts` folder to your GTA V directory.    
+
