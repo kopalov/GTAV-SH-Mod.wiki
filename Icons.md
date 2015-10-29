@@ -9,3 +9,5 @@ In our mod we use a couple of icons to show the difference between for instance 
 ![Apartment](https://cloud.githubusercontent.com/assets/4426337/10831246/d292fc04-7e84-11e5-80d6-be557e3907f4.png). Apartment    
 
 ![Hotel](https://cloud.githubusercontent.com/assets/4426337/10831243/cfc7dd28-7e84-11e5-9c01-8748ec9add5a.png). Hotel   
+
+![Savespot](https://cloud.githubusercontent.com/assets/4426337/10834254/173a4926-7e98-11e5-8e3b-b5649d034a2f.png). Savespot
