@@ -34,7 +34,7 @@ This mod uses `persistence` system which means that it stores and retrieves data
 **1a.** [Download the mod here](https://github.com/prexis74/GTAV-SH-Mod)     
 **1b.** Scroll down to the section `Download` and proceed with downloading the latest version.     
 **1c.** Save to a location on your harddrive and extract the folder.    
-**1d.** Navigate to `scripts/addins/savehouse_mod.lua` and open it with Notepad or similar software.
+**1d.** Open the folder and navigate to `scripts/addins/savehouse_mod.lua` and open it with Notepad or similar software.
 **1e.** Change line 10 to reflect the path where you created the folder    
 ![Line 10](https://cloud.githubusercontent.com/assets/4426337/10830196/a7ad51b6-7e7e-11e5-97b0-20a0f05ffa63.png).     
 **1f.** Now change:
