@@ -18,11 +18,12 @@ Enter / Accept: Numpad 5
 Control key : NN = Not necessary for controller.     
 Mod on/off key : NI = Currently not yet implemented.     
 Custom Savehouse key : RB + X     
-Blips off key : LT + RT + X
-Blips on key : LT + RT + A
-Navigate up : LT + RSUP
-Navigate down : LT + RSDOWN
-Enter / Accept: LT + A
+Blips off key : LT + RT + X     
+Blips on key : LT + RT + A     
+Navigate up : LT + RSUP     
+Navigate down : LT + RSDOWN     
+Enter / Accept: LT + A     
+
 
 
 
