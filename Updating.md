@@ -1,0 +1,1 @@
+We are constantly improving this mod until it is at the spot we want it to be. Therefore there will be a lot of updating involved. We try to keep this as pleasant and easy as possible for everyone but sometimes it requires a bit of work to maintain all your data.
