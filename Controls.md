@@ -2,15 +2,17 @@ In this mod we try to use as few controls as possible but still there are some. 
 
 # Keyboard
 
+GUI Menu controls:
+Navigate up : Numpad 8     
+Navigate down : Numpad 2     
+Enter / Accept: Numpad 5 
+
 Control key : Ctrl      
 **Keep in mind that all keys below are in combination with the control key**     
 Mod on/off key : Numpad 0     
 Custom Savehouse key : Numpad 1     
 Blips off key : Numpad 7     
 Blips on key : Numpad 9     
-Navigate up : Numpad 8     
-Navigate down : Numpad 2     
-Enter / Accept: Numpad 5     
 
 # Controller 
 **(Tested with XBOX 360 Controller)**       
