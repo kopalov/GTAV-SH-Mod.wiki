@@ -17,8 +17,7 @@ Blips on key : Numpad 9
 
 # Controller 
 **(Tested with XBOX 360 Controller)**       
-      
-Control key : Not necessary for controller.     
+
 Mod on/off key : Currently not yet implemented.     
 Custom Savehouse key : RB + X     
 Blips off key : LT + RT + X     
