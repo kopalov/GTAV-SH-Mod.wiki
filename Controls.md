@@ -9,11 +9,11 @@ Navigate down : Numpad 2
 Enter / Accept: Numpad 5 
 
 Control key : Ctrl      
-**Keep in mind that all keys below are in combination with the control key**     
-Mod on/off key : Numpad 0     
-Custom Savehouse key : Numpad 1     
-Blips off key : Numpad 7     
-Blips on key : Numpad 9     
+  
+Mod on/off key : Control + Numpad 0     
+Custom Savehouse key : Control + Numpad 1     
+Blips off key : Control + Numpad 7     
+Blips on key : Control + Numpad 9     
 
 # Controller 
 **(Tested with XBOX 360 Controller)**       
