@@ -3,6 +3,7 @@ In this mod we try to use as few controls as possible but still there are some. 
 # Keyboard
 
 GUI Menu controls:
+
 Navigate up : Numpad 8     
 Navigate down : Numpad 2     
 Enter / Accept: Numpad 5 
