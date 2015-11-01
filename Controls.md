@@ -2,6 +2,8 @@ In this mod we try to use as few controls as possible but still there are some. 
 
 # Keyboard
 
+// All keys are rebindable //
+
 Control key : Ctrl      
   
 Mod on/off key : Control + Numpad 0     
