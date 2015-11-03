@@ -15,8 +15,8 @@ GUI Menu Navigate up : Numpad 8
 GUI Menu Navigate down : Numpad 2     
 GUI Menu Enter / Accept: Numpad 5   
 
-### No Notepad Configuration
-*To use our mod without notepad you need to make changes to the `shGUI.lua` file. To make it easy we have already done it for you. [Download No Notepad Configuration](https://files.gitter.im/kopalov/GTAV-SH-Mod/uqIe/shGUI.lua)*
+### No Numpad Configuration
+*To use our mod without numpad you need to make changes to the `shGUI.lua` file. To make it easy we have already done it for you. [Download No Numpad Configuration](https://files.gitter.im/kopalov/GTAV-SH-Mod/uqIe/shGUI.lua)*
 
 *GUI Menu Navigate up : Arrow Up*     
 *GUI Menu Navigate down : Arrow Down*     
