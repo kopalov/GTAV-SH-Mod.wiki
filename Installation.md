@@ -14,9 +14,7 @@ Follow the instructions on that page to install Script HookV.
     
 **2c.** Extract the .zip file to a location of your preference.   
 **2d.** Open the extracted folder and delete `LUA_SDK.asi`.    
-**2e.** Copy `scripts` folder and `LUA.asi` to your GTA V directory.
-
-**3.** A program that allows editing of `.lua` files. Notepad can be used for this but we recommend [Notepad++](https://notepad-plus-plus.org/) or [Atom.io](https://atom.io) with `lua-language` plugin.    
+**2e.** Copy `scripts` folder and `LUA.asi` to your GTA V directory.  
      
 ## Installation
 **1a.** [Download the mod here](https://github.com/prexis74/GTAV-SH-Mod)     
