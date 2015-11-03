@@ -15,6 +15,9 @@ GUI Menu Navigate up : Numpad 8
 GUI Menu Navigate down : Numpad 2     
 GUI Menu Enter / Accept: Numpad 5   
 
+### No Notepad Configuration
+*To use our mod without notepad you need to make changes to the `shGUI.lua` file. To make it easy we have already done it for you. [Download No Notepad Configuration](https://files.gitter.im/kopalov/GTAV-SH-Mod/LM5y/shGUI.lua)*
+
 # Controller 
 **(Tested with XBOX 360 Controller)**       
 
