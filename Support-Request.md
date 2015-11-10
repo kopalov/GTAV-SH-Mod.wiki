@@ -14,7 +14,7 @@ Usually Step 1 is enough. However, we can ask you to proceed to Step 2.<br>
 
 Step 2.<br>
 
-We need to know which Visual C++ packages and .NET Framework(s) are installed on your system.<br>
+We need to know which Visual C++ packages and .NET Framework(s) are installed on your system. (These can be found in Control Panel/Programs and Features. If you are not sure where that is, google it)<br>
 2a. Create a screenshot from all the Microsoft Visual C++ .... packages.<br>
 2b. Create a screenshot from all the Microsoft .NET Framework .... packages.<br>
 Send these screenshots to us the same way you did in Step 1.<br> 
