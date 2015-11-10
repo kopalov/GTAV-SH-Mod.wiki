@@ -90,5 +90,3 @@ And not:
 1,1,0,0,0,0,0,-1066.7385253906,-1152.8004150391,2.3458766937256,24.428289413452,1,0
 ```
 
-# More details for savehouses / hotels will be coming soon...
-
