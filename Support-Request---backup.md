@@ -1,6 +1,6 @@
 Thank you for your support request. Before we dive into your problem we need to receive a few details from you. For some of these details we will ask you to create screenshots! You can do this with Monosnap, Fraps or use PrintScreen/Paint technique. If you don't know how to do this, google it.<br><br>
 
-Please be aware, that no support is given for pirated or outdated game copies (build 350.2 etc). Buy the game or apply last patch, this will usually fix everything.<br><br>
+Please be aware, that no support is given for pirated or outdated game copies (build 350.2 etc). Buy the game or apply last patch, this will usually fix everything.<br>
 
 Step 1. <br>
 
@@ -9,8 +9,7 @@ We need to know what is installed and what is not:<br>
 1b. Create a screenshot from your GTA 5/scripts directory.<br>
 1c. Create a screenshot from your GTA 5/scripts/addins directory.<br>
 1d. Create a screenshot from your GTA 5/scripts/addins/savehousefolder directory.<br>
-Send these screenshots to us (Just drag and drop them into Gitter chat: https://gitter.im/kopalov/GTAV-SH-Mod)<br><br>
-
+Send these screenshots to us (Just drag and drop them into Gitter chat: https://gitter.im/kopalov/GTAV-SH-Mod)<br>
 Usually Step 1 is enough. However, we can ask you to proceed to Step 2.<br>
 
 Step 2.<br>
