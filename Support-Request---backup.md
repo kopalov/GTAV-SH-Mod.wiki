@@ -1,27 +1,21 @@
-Thank you for your support request. Before we dive into your problem we need to receive a few details from you. For some of these details we will ask you to create screenshots! You can do this with a program called Monosnap.<br><br>
+Thank you for your support request. Before we dive into your problem we need to receive a few details from you. For some of these details we will ask you to create screenshots! You can do this with Monosnap, Fraps or use PrintScreen/Paint technique. If you don't know how to do this, google it.<br><br>
+
+Please be aware, that no support is given for pirated or outdated game copies (build 350.2 etc). Buy the game or apply last patch, this will usually fix everything.<br><br>
+
+Step 1. <br>
 
 We need to know what is installed and what is not:<br>
 1a. Create a screenshot from your GTA 5 directory.<br>
 1b. Create a screenshot from your GTA 5/scripts directory.<br>
 1c. Create a screenshot from your GTA 5/scripts/addins directory.<br>
 1d. Create a screenshot from your GTA 5/scripts/addins/savehousefolder directory.<br>
-1e. Create a screenshot from your GTA 5/scripts/libs directory.<br>
-Add all these screenshots to a folder with your USERNAME.<br><br>
+Send these screenshots to us (Just drag and drop them into Gitter chat: https://gitter.im/kopalov/GTAV-SH-Mod)<br><br>
 
-We need to know which Visual C++ packages are installed on your system.<br>
-Open your program uninstaller in windows this is called "Programs and Features" if you don't know how to open it then Google it.<br><br>
+Usually Step 1 is enough. However, we can ask you to proceed to Step 2.<br>
+
+Step 2.<br>
+
+We need to know which Visual C++ packages and .NET Framework(s) are installed on your system.<br>
 2a. Create a screenshot from all the Microsoft Visual C++ .... packages.<br>
-Add this screenshot to the folder with your USERNAME.<br><br>
-
-We need to know which .NET Framework(s) are installed on your system.<br>
-Open your program uninstaller in windows this is called "Programs and Features" if you don't know how to open it then Google it.<br><br>
-3a. Create a screenshot from all the Microsoft .NET Framework .... packages.<br>
-Add this screenshot to the folder with your USERNAME.<br><br>
-
-We need to know the current version of your setup.<br>
-4a. Create a screenshot from the launcher or ingame versioning.<br>
-Add this screenshot to the folder with your USERNAME.<br><br>
-
-Now send us all the screenshots inside the USERNAME folder as ONE zip package.<br>
-5a. Create the .zip package.<br>
-5b. Drag and drop it in our chat at: https://gitter.im/kopalov/GTAV-SH-Mod<br><br>
+2b. Create a screenshot from all the Microsoft .NET Framework .... packages.<br>
+Send these screenshots to us the same way you did in Step 1.<br> 
