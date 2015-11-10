@@ -26,7 +26,7 @@ GUI Menu Enter / Accept: Numpad 5
 # Controller 
 **(Tested with XBOX 360 Controller)**       
 
-Mod on/off key : LT + RT + R3 (coming in 0.8.7)       
+Mod on/off key : LT + RT + R3         
 Custom Savehouse key : RB + X     
 Blips off key : LT + RT + X     
 Blips on key : LT + RT + A     
