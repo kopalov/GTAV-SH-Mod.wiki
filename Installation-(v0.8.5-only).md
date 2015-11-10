@@ -16,7 +16,11 @@ Follow the instructions on that page to install Script HookV.
 **2d.** Open the extracted folder and delete `LUA_SDK.asi`.    
 **2e.** Copy `scripts` folder and `LUA.asi` to your GTA V directory.
 
-**3.** A program that allows editing of `.lua` files. Notepad can be used for this but we recommend [Notepad++](https://notepad-plus-plus.org/) or [Atom.io](https://atom.io) with `lua-language` plugin.    
+**3.** Download and install Visual C++: [Go to download page](https://www.microsoft.com/en-us/download/details.aspx?id=48145)   
+
+**4.** Download and install Microsoft .NET Framework: [Go to download page](http://www.microsoft.com/en-us/download/details.aspx?id=42643)   
+
+**5.** A program that allows editing of `.lua` files. Notepad can be used for this but we recommend [Notepad++](https://notepad-plus-plus.org/) or [Atom.io](https://atom.io) with `lua-language` plugin.    
 
 ## Creating `The Savehouse Mod` folder
 This mod uses `persistence` system which means that it stores and retrieves data from your harddisk. Therefore it is essential not to skip this step as the mod will not work without it.   
