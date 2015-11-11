@@ -28,7 +28,9 @@ Second, add this array to local interior = {...
 Don't forget to change interior number (1st digit in array). Also, don't forget a comma in the end of previous line!
 
 ![debug4](https://cloud.githubusercontent.com/assets/15130745/11078855/66ce91ce-8819-11e5-9d53-ab8428fc248e.png)
+
 ![debug5](https://cloud.githubusercontent.com/assets/15130745/11078835/477aefe8-8819-11e5-94a1-a738dcb9e263.png)
+
 ![debug6](https://cloud.githubusercontent.com/assets/15130745/11078839/4b358440-8819-11e5-8833-1f1a788df283.png)
 
 Last step. Assign some savehouse that interior number. See 2) for this.
