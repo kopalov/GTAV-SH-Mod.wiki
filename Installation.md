@@ -31,5 +31,4 @@ Follow the instructions on that page to install Script HookV.
 **1d.** Copy the `scripts` folder to your GTA V directory.    
 **1e.** Play the game.
 
-## Upgrading from previous version
-In case of updating we recommend strongly to [read our wiki page](https://github.com/prexis74/GTAV-SH-Mod/wiki/Updating) regarding this subject.
+Due to wardrobes introduction in 0.8.8, new variable "did_frank_move" was added to mod options. Please change "= false" to "= true" if Franklin in your save file has already moved from his aunt's house to Vinewood Hills mansion.
