@@ -7,6 +7,8 @@ Our mod is dependent on several other mods and they need to be installed prior i
 **1.** Download and install Script HookV: [Go to download page](http://dev-c.com/gtav/scripthookv/)    
 Follow the instructions on that page to install Script HookV.
 
+**1a.** Download and install Community Script HookV.NET plugin: [Go to download page](https://github.com/crosire/scripthookvdotnet/releases)
+
 **2a.** Download and install LUA Plugin for Script HookV: [Go to download page](https://github.com/gallexme/LuaPlugin-GTAV)    
 **2b.** Click on `Download Zip`   
     
