@@ -7,7 +7,6 @@ Video with instructions: https://www.youtube.com/watch?v=-6lMm9tqMBM
 Our mod is dependent on several other mods and they need to be installed prior installing our mod.
 
 **1.** Download and install Script HookV: [Go to download page](http://dev-c.com/gtav/scripthookv/)    
-Follow the instructions on that page to install Script HookV.
 
 **1a.** Download and install Community Script HookV.NET plugin: [Go to download page](https://github.com/crosire/scripthookvdotnet/releases)
 
@@ -24,7 +23,7 @@ Follow the instructions on that page to install Script HookV.
 
 **4.** Download and install Microsoft .NET Framework: [Go to download page](http://www.microsoft.com/en-us/download/details.aspx?id=42643)   
 
-**5.** Download and install Map Editor by Guadmaz: [Go to download page](https://www.gta5-mods.com/scripts/map-editor). Please note that in 0.8.8 Map Editor is no longer required, but you still need it if you want to use our custom interiors (currently 4 of those).
+**5.** Download and install Map Editor by Guadmaz: [Go to download page](https://www.gta5-mods.com/scripts/map-editor). Please note that in 0.8.8 Map Editor is no longer required, but you still need it if you want to use our custom interiors (currently there are 4 of those).
      
 ## Installation
 **1a.** [Download the mod here](https://github.com/prexis74/GTAV-SH-Mod)     
