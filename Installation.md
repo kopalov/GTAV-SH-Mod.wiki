@@ -1,6 +1,6 @@
 In this chapter you will find detailed information about the installation of this mod. Carefully read and follow these instructions for a quick installation.
 
-Video with instructions: (https://www.youtube.com/watch?v=-6lMm9tqMBM)
+Video with instructions: https://www.youtube.com/watch?v=-6lMm9tqMBM
 
 ## Requirements
 
