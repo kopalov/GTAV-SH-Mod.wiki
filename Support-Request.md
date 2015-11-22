@@ -1,6 +1,6 @@
 Thank you for your support request. Before we dive into your problem we need to receive a few details from you. For some of these details we will ask you to create screenshots! You can do this with Monosnap, Fraps or use PrintScreen/Paint technique. If you don't know how to do this, google it.<br><br>
 
-Please be aware, that no support is given for pirated or outdated game copies (build 350.2 etc). Buy the game or apply last patch, this will usually fix everything.<br>
+**Please be aware, that no support is given for pirated or outdated game copies (build 350.2 etc). Buy the game or apply last patch, this will usually fix everything.**<br>
 
 ###Step 1. <br>
 
