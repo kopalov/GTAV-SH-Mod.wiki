@@ -2,7 +2,7 @@ Thank you for your support request. Before we dive into your problem we need to 
 
 Please be aware, that no support is given for pirated or outdated game copies (build 350.2 etc). Buy the game or apply last patch, this will usually fix everything.<br>
 
-Step 1. <br>
+###Step 1. <br>
 
 We need to know what is installed and what is not:<br>
 1a. Create a screenshot from your GTA 5 directory.<br>
@@ -12,7 +12,7 @@ We need to know what is installed and what is not:<br>
 Send these screenshots to us (Just drag and drop them into Gitter chat: https://gitter.im/kopalov/GTAV-SH-Mod)<br>
 Usually Step 1 is enough. However, we can ask you to proceed to Step 2.<br>
 
-Step 2.<br>
+###Step 2.<br>
 
 We need to know which Visual C++ packages and .NET Framework(s) are installed on your system. (These can be found in Control Panel/Programs and Features. If you are not sure where that is, google it)<br>
 2a. Create a screenshot from all the Microsoft Visual C++ .... packages.<br>
