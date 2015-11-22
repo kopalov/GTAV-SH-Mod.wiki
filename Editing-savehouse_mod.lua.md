@@ -13,7 +13,7 @@ Go to line 655(839 in v0.8.8) and change it like this:
 ![debug](https://cloud.githubusercontent.com/assets/15130745/11078908/b92a87ca-8819-11e5-92eb-9d700dfd2d27.png)
 ![debug2](https://cloud.githubusercontent.com/assets/15130745/11078913/bed9afac-8819-11e5-9f23-e44995132f71.png)
 
-Launch GTA V and go to realtor office. Choose house class. Now for each house you see text description on screen: House number, Interior number, Camera heading. Write down house and camera numbers for house you want to change interior in.
+Launch GTA V and go to realtor office. Choose house class. Now for each house you see text description on screen: House number, Interior number, Camera heading. Write down house number for house you want to change interior in.
 
 Now go to local h = {...
 Line 238(279 in v0.8.8):
