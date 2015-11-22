@@ -1,6 +1,9 @@
 In this chapter you will find detailed information about the installation of this mod. Carefully read and follow these instructions for a quick installation.
 
-Video with instructions: https://www.youtube.com/watch?v=-6lMm9tqMBM
+## Installation Instructions Video
+<a href="https://www.youtube.com/watch?v=-6lMm9tqMBM
+" target="_blank"><img src="https://files.gitter.im/hennysmafter/UQLI/GTA_Savehouse_088_3.jpg" 
+alt="GTA 5 Savehouse Mod Video Poster" width="711" height="400" border="10" /></a>
 
 ## Requirements
 
