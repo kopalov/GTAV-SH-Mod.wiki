@@ -22,7 +22,7 @@ In a very rare occasion we will ask you to proceed with Step 3.
 
 ###Step 3.<br>
 
-Both the previous steps must have been correct so there is no other option then checking the versions of the Game files.
+Both the previous steps must have been correct so there is no other option then checking the versions of the Game files.<br>
 3a. Create a screenshot from the GTA 5 Launcher with all the version numbers.<br>
 3b. Create a screenshot when launching the game with the version number in the bottom right corner.<br>
 Send these screenshots to us the same way you did in Step 1.<br> 
